@@ -1,0 +1,15 @@
+Recording: EN-06
+Tenant: both
+Language: en
+Noise: none
+Expected: NOT Meeting Cancelled (client cancels off-mic). Expected: no clear outcome
+Length: 33.5s
+
+Staff: Hello, this is Ali from the property team, about your meeting on Thursday.
+   [client talking - not recorded, 8s silence]
+Staff: Oh... okay.
+   [client talking - not recorded, 6s silence]
+Staff: I see, I see.
+   [client talking - not recorded, 8s silence]
+Staff: No problem. Thank you.
+   [client talking - not recorded, 3s silence]

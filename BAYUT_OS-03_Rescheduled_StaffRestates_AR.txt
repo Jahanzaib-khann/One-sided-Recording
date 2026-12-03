@@ -1,0 +1,22 @@
+Recording: OS-03
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: Meeting Rescheduled to Saturday 2 PM
+Length: 45.7s
+
+Staff: السلام عليكم أستاذ محمد، معك فيصل من بيوت. بخصوص الـ meeting يوم الخميس الساعة أربع العصر.
+   (Hello Mr. Mohammed, Faisal from Bayut, about the meeting on Thursday at four PM.)
+   [client talking - not recorded, 6s silence]
+Staff: آها، الخميس ما يناسبك؟ ولا يهمك أبد.
+   (Oh, Thursday doesn't suit you? No problem at all.)
+   [client talking - not recorded, 5s silence]
+Staff: طيب وش رايك يوم السبت؟ الساعة ثنتين الظهر يناسبك؟
+   (How about Saturday? Does two PM work for you?)
+   [client talking - not recorded, 4s silence]
+Staff: تمام، أجل نغيّر الموعد من الخميس إلى السبت الساعة ثنتين الظهر.
+   (Okay, so we move the appointment from Thursday to Saturday at two PM.)
+   [client talking - not recorded, 3s silence]
+Staff: خلاص، صار الموعد السبت الساعة ثنتين. نشوفك إن شاء الله، مع السلامة.
+   (Done, the appointment is now Saturday at two. See you, goodbye.)
+   [client talking - not recorded, 2s silence]

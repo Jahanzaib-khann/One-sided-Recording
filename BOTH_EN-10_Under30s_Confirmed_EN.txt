@@ -1,0 +1,11 @@
+Recording: EN-10
+Tenant: both
+Language: en
+Noise: none
+Expected: No analysis (under 30 s) even though staff restates the confirmation
+Length: 15.2s
+
+Staff: Hi, Ali from the property team. Shall we confirm your meeting on Thursday at four PM?
+   [client talking - not recorded, 3s silence]
+Staff: Great, it's confirmed. Bye.
+   [client talking - not recorded, 2s silence]

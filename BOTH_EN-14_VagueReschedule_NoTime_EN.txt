@@ -1,0 +1,15 @@
+Recording: EN-14
+Tenant: both
+Language: en
+Noise: none
+Expected: Edge: client wants to move it but gives no day/time. Check ticket: likely no clear outcome / Follow Up, NOT Rescheduled with a made-up date
+Length: 35.2s
+
+Staff: Hello, this is Ali from the property team, about your Thursday four PM meeting.
+   [client talking - not recorded, 6s silence]
+Staff: Oh, Thursday doesn't work for you? Okay.
+   [client talking - not recorded, 6s silence]
+Staff: So sometime next week, but you're not sure which day? No problem.
+   [client talking - not recorded, 6s silence]
+Staff: Alright, just call me when you know a time. Bye.
+   [client talking - not recorded, 2s silence]

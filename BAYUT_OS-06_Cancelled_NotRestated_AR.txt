@@ -1,0 +1,19 @@
+Recording: OS-06
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: NOT Meeting Cancelled (client cancels off-mic). Expected: no clear outcome
+Length: 35.4s
+
+Staff: السلام عليكم، معك فيصل من بيوت، بخصوص الموعد يوم الخميس.
+   (Hello, Faisal from Bayut, about the appointment on Thursday.)
+   [client talking - not recorded, 8s silence]
+Staff: آه... طيب.
+   (Ah... okay.)
+   [client talking - not recorded, 6s silence]
+Staff: فاهم، فاهم.
+   (I understand, I understand.)
+   [client talking - not recorded, 8s silence]
+Staff: ولا يهمك. يعطيك العافية.
+   (No problem. Thanks.)
+   [client talking - not recorded, 3s silence]

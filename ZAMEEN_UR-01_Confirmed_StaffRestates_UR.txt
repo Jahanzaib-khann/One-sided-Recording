@@ -1,0 +1,25 @@
+Recording: UR-01
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: Meeting Confirmed
+Length: 50.9s
+
+Staff: السلام علیکم، خان صاحب؟ میں احمد بات کر رہا ہوں زمین ڈاٹ کام سے۔
+   (Hello, Mr. Khan? This is Ahmed from Zameen.com.)
+   [client talking - not recorded, 3s silence]
+Staff: جی، میں آپ کی meeting کے حوالے سے کال کر رہا ہوں جو Thursday کو four PM پر ہمارے office میں ہے۔
+   (I'm calling about your meeting on Thursday at four PM at our office.)
+   [client talking - not recorded, 6s silence]
+Staff: جی جی، اس project میں تین اور چار بیڈ روم کے apartments ہیں، اور parking بھی ساتھ ہی ہے۔
+   (Yes, the project has three- and four-bedroom apartments, and parking is right there.)
+   [client talking - not recorded, 5s silence]
+Staff: ٹھیک ہے، تو میں confirm کر دوں، آپ Thursday کو four PM پر آ رہے ہیں نا؟
+   (Okay, so shall I confirm, you're coming Thursday at four PM, right?)
+   [client talking - not recorded, 3s silence]
+Staff: بہت اچھا، تو آپ کی meeting confirm ہو گئی ہے، Thursday four PM۔ میں آپ کو location واٹس ایپ کر دیتا ہوں۔
+   (Great, your meeting is confirmed, Thursday four PM. I'll WhatsApp you the location.)
+   [client talking - not recorded, 3s silence]
+Staff: جی بہت شکریہ، اللہ حافظ۔
+   (Thank you, goodbye.)
+   [client talking - not recorded, 2s silence]

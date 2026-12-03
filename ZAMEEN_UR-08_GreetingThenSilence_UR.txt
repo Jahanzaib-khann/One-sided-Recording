@@ -1,0 +1,10 @@
+Recording: UR-08
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: No meeting outcome (live pattern: greeting then 30+ s nothing)
+Length: 37.2s
+
+Staff: السلام علیکم، میرا نام احمد ہے، میں زمین ڈاٹ کام سے بات کر رہا ہوں۔
+   (Hello, my name is Ahmed, I'm calling from Zameen.com.)
+   [client talking - not recorded, 32s silence]

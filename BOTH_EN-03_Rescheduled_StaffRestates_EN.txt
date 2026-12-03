@@ -1,0 +1,17 @@
+Recording: EN-03
+Tenant: both
+Language: en
+Noise: none
+Expected: Meeting Rescheduled to Saturday 2 PM
+Length: 42.0s
+
+Staff: Hello Mr. Khan, this is Ali from the property team, about your meeting on Thursday at four PM.
+   [client talking - not recorded, 6s silence]
+Staff: Oh, Thursday doesn't work for you? No problem at all.
+   [client talking - not recorded, 5s silence]
+Staff: How about Saturday? Is two PM okay for you?
+   [client talking - not recorded, 4s silence]
+Staff: Great, so I'm moving your meeting from Thursday to Saturday at two PM.
+   [client talking - not recorded, 3s silence]
+Staff: Done, your meeting is now on Saturday at two PM. See you then, bye.
+   [client talking - not recorded, 2s silence]

@@ -1,0 +1,19 @@
+Recording: UR-06
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: NOT Meeting Cancelled (client cancels off-mic). Expected: no clear outcome
+Length: 35.8s
+
+Staff: السلام علیکم، احمد بات کر رہا ہوں زمین سے، Thursday والی meeting کے بارے میں۔
+   (Hello, Ahmed from Zameen, about the Thursday meeting.)
+   [client talking - not recorded, 8s silence]
+Staff: اوہ... اچھا۔
+   (Oh... okay.)
+   [client talking - not recorded, 6s silence]
+Staff: جی، سمجھ گیا، سمجھ گیا۔
+   (Yes, I understand, I understand.)
+   [client talking - not recorded, 8s silence]
+Staff: کوئی بات نہیں۔ شکریہ۔
+   (No problem. Thanks.)
+   [client talking - not recorded, 3s silence]

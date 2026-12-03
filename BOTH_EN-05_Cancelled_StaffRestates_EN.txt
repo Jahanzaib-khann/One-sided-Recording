@@ -1,0 +1,15 @@
+Recording: EN-05
+Tenant: both
+Language: en
+Noise: none
+Expected: Meeting Cancelled
+Length: 34.7s
+
+Staff: Hello Mr. Khan, this is Ali from the property team, about your meeting on Thursday at four PM.
+   [client talking - not recorded, 6s silence]
+Staff: I understand, so you're not interested in the project right now.
+   [client talking - not recorded, 5s silence]
+Staff: No problem, I'll cancel your Thursday meeting then.
+   [client talking - not recorded, 3s silence]
+Staff: Done, your meeting is cancelled. If you need anything later, just call me. Goodbye.
+   [client talking - not recorded, 2s silence]

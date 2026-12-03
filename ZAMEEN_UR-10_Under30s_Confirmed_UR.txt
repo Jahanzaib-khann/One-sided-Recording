@@ -1,0 +1,13 @@
+Recording: UR-10
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: No analysis (under 30 s) even though staff restates the confirmation
+Length: 13.8s
+
+Staff: السلام علیکم، احمد زمین سے۔ آپ کی Thursday four PM والی meeting confirm کر دوں؟
+   (Hello, Ahmed from Zameen. Shall I confirm your Thursday four PM meeting?)
+   [client talking - not recorded, 3s silence]
+Staff: جی ٹھیک ہے، confirm ہو گئی۔ اللہ حافظ۔
+   (Okay, it's confirmed. Goodbye.)
+   [client talking - not recorded, 2s silence]

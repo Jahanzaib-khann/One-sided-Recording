@@ -1,0 +1,19 @@
+Recording: OS-05
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: Meeting Cancelled
+Length: 38.0s
+
+Staff: السلام عليكم أستاذ محمد، معك فيصل من بيوت، بخصوص الـ meeting يوم الخميس الساعة أربع.
+   (Hello Mr. Mohammed, Faisal from Bayut, about the meeting on Thursday at four.)
+   [client talking - not recorded, 6s silence]
+Staff: فاهم عليك، يعني ما عاد عندك اهتمام بالمشروع حالياً.
+   (I understand, so you're no longer interested in the project right now.)
+   [client talking - not recorded, 5s silence]
+Staff: ولا يهمك، أجل بلغي الموعد حق يوم الخميس.
+   (No problem, then I'll cancel Thursday's appointment.)
+   [client talking - not recorded, 3s silence]
+Staff: خلاص، تم إلغاء الموعد. وإذا احتجت شي مستقبلاً كلمني. مع السلامة.
+   (Done, the appointment is cancelled. If you need anything later, call me. Goodbye.)
+   [client talking - not recorded, 2s silence]

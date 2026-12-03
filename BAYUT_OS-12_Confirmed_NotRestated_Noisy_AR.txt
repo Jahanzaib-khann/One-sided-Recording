@@ -1,0 +1,22 @@
+Recording: OS-12
+Tenant: bayut
+Language: ar
+Noise: office
+Expected: NOT Meeting Confirmed (checks the AI does not invent an outcome from noise)
+Length: 35.1s
+
+Staff: السلام عليكم، أستاذ محمد؟ معك فيصل من بيوت، بخصوص الموعد.
+   (Peace be upon you, Mr. Mohammed? This is Faisal from Bayut, about the appointment.)
+   [client talking - not recorded, 7s silence]
+Staff: إيه.
+   (Yes.)
+   [client talking - not recorded, 4s silence]
+Staff: إيه إيه، طيب.
+   (Yes yes, okay.)
+   [client talking - not recorded, 6s silence]
+Staff: تمام، تمام.
+   (Alright, alright.)
+   [client talking - not recorded, 5s silence]
+Staff: زين، أبشر. يعطيك العافية، مع السلامة.
+   (Good, sure. Thanks, goodbye.)
+   [client talking - not recorded, 2s silence]

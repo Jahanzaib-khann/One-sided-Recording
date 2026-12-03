@@ -1,0 +1,9 @@
+Recording: EN-08
+Tenant: both
+Language: en
+Noise: none
+Expected: No meeting outcome (live pattern: greeting then 30+ s nothing)
+Length: 37.0s
+
+Staff: Hello, good afternoon. My name is Ali, calling from the property team.
+   [client talking - not recorded, 32s silence]

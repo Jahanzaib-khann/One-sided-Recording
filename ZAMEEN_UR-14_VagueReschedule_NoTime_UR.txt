@@ -1,0 +1,19 @@
+Recording: UR-14
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: Edge: client wants to move it but gives no day/time. Check ticket: likely no clear outcome / Follow Up, NOT Rescheduled with a made-up date
+Length: 37.9s
+
+Staff: السلام علیکم، احمد زمین سے، آپ کی Thursday four PM والی appointment کے بارے میں۔
+   (Hello, Ahmed from Zameen, about your Thursday four PM appointment.)
+   [client talking - not recorded, 6s silence]
+Staff: اچھا، Thursday آپ کے لیے ممکن نہیں؟ ٹھیک ہے۔
+   (Oh, Thursday isn't possible for you? Okay.)
+   [client talking - not recorded, 6s silence]
+Staff: یعنی اگلے ہفتے کسی دن، لیکن ابھی پکا نہیں پتا؟ کوئی بات نہیں۔
+   (So some day next week, but not sure yet? No problem.)
+   [client talking - not recorded, 6s silence]
+Staff: ٹھیک ہے، جب time پتا چلے تو مجھے کال کر لیجیے گا۔ اللہ حافظ۔
+   (Okay, call me when you know the time. Goodbye.)
+   [client talking - not recorded, 2s silence]

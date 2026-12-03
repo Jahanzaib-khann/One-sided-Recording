@@ -1,0 +1,19 @@
+Recording: OS-07
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: NOT Meeting Confirmed. Staff only ASKS 'can you come Thursday at four?' and the answer is not recorded. Expected: no clear outcome
+Length: 35.9s
+
+Staff: السلام عليكم، معك فيصل من بيوت.
+   (Hello, this is Faisal from Bayut.)
+   [client talking - not recorded, 5s silence]
+Staff: بخصوص الموعد، تقدر تجينا يوم الخميس الساعة أربع العصر؟
+   (About the appointment, can you come on Thursday at four PM?)
+   [client talking - not recorded, 10s silence]
+Staff: آها... طيب.
+   (Ah... okay.)
+   [client talking - not recorded, 7s silence]
+Staff: تمام، يعطيك العافية. مع السلامة.
+   (Alright, thanks. Goodbye.)
+   [client talking - not recorded, 2s silence]

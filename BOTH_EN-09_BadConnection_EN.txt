@@ -1,0 +1,15 @@
+Recording: EN-09
+Tenant: both
+Language: en
+Noise: none
+Expected: No meeting outcome (bad line, no real conversation)
+Length: 36.1s
+
+Staff: Hello? Hello?
+   [client talking - not recorded, 4s silence]
+Staff: Can you hear me? Hello?
+   [client talking - not recorded, 7s silence]
+Staff: Your voice is breaking up... hello?
+   [client talking - not recorded, 9s silence]
+Staff: I can't hear you properly, I'll call you back.
+   [client talking - not recorded, 5s silence]

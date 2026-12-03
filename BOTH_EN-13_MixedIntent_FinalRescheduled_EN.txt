@@ -1,0 +1,15 @@
+Recording: EN-13
+Tenant: both
+Language: en
+Noise: none
+Expected: Meeting Rescheduled to Saturday 2 PM (client first wants to cancel, then agrees to Saturday)
+Length: 40.0s
+
+Staff: Hello Mr. Khan, this is Ali from the property team, about your meeting on Thursday at four PM.
+   [client talking - not recorded, 6s silence]
+Staff: Oh, you want to cancel it? Wait, instead of cancelling, how about we move it to another day?
+   [client talking - not recorded, 6s silence]
+Staff: Would Saturday at two PM work for you?
+   [client talking - not recorded, 4s silence]
+Staff: Perfect, so we won't cancel. I'm moving your meeting to Saturday at two PM. Bye.
+   [client talking - not recorded, 2s silence]

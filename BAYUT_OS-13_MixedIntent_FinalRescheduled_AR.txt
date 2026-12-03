@@ -1,0 +1,19 @@
+Recording: OS-13
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: Meeting Rescheduled to Saturday 2 PM (client first wants to cancel, then agrees to Saturday)
+Length: 41.2s
+
+Staff: السلام عليكم أستاذ محمد، معك فيصل من بيوت، بخصوص الـ meeting يوم الخميس الساعة أربع.
+   (Hello Mr. Mohammed, Faisal from Bayut, about the meeting on Thursday at four.)
+   [client talking - not recorded, 6s silence]
+Staff: آها، تبي تلغي الموعد؟ طيب لحظة، وش رايك بدال الإلغاء نخليه يوم ثاني؟
+   (Oh, you want to cancel? Wait, instead of cancelling, how about another day?)
+   [client talking - not recorded, 6s silence]
+Staff: السبت الساعة ثنتين الظهر يناسبك؟
+   (Does Saturday at two PM suit you?)
+   [client talking - not recorded, 4s silence]
+Staff: ممتاز، أجل ما نلغي، نغيّر الموعد للسبت الساعة ثنتين الظهر. مع السلامة.
+   (Great, so we don't cancel, we move it to Saturday at two PM. Goodbye.)
+   [client talking - not recorded, 2s silence]

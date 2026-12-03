@@ -1,0 +1,25 @@
+Recording: OS-01
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: Meeting Confirmed
+Length: 52.8s
+
+Staff: السلام عليكم، هلا أستاذ محمد. معك فيصل من بيوت.
+   (Peace be upon you, hello Mr. Mohammed. This is Faisal from Bayut.)
+   [client talking - not recorded, 3s silence]
+Staff: الله يسلمك. أكلمك بخصوص الـ meeting حقنا يوم الخميس الساعة أربع العصر في الـ sales center.
+   (Thank you. I'm calling about our meeting on Thursday at four PM at the sales center.)
+   [client talking - not recorded, 6s silence]
+Staff: إيه إيه، المشروع فيه ثلاث غرف وأربع غرف، والـ parking متوفر قدام المبنى.
+   (Yes yes, the project has three- and four-bedroom units, and parking is in front of the building.)
+   [client talking - not recorded, 5s silence]
+Staff: تمام. يعني نأكد الموعد، الخميس الساعة أربع العصر، صح؟
+   (Okay. So we confirm the appointment, Thursday at four PM, right?)
+   [client talking - not recorded, 3s silence]
+Staff: ممتاز، خلاص تم التأكيد. الخميس الساعة أربع، وبرسل لك الـ location على الواتساب.
+   (Excellent, it's confirmed. Thursday at four, and I'll send you the location on WhatsApp.)
+   [client talking - not recorded, 3s silence]
+Staff: أبشر. الله يحفظك، مع السلامة.
+   (Sure. Take care, goodbye.)
+   [client talking - not recorded, 2s silence]

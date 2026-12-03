@@ -1,0 +1,19 @@
+Recording: EN-01
+Tenant: both
+Language: en
+Noise: none
+Expected: Meeting Confirmed
+Length: 51.0s
+
+Staff: Hello, good afternoon! Am I speaking with Mr. Khan? This is Ali from the property team.
+   [client talking - not recorded, 3s silence]
+Staff: I'm calling about your meeting with us on Thursday at four PM at our sales office.
+   [client talking - not recorded, 6s silence]
+Staff: Yes, yes, the project has three and four bedroom apartments, and there is parking right in front.
+   [client talking - not recorded, 5s silence]
+Staff: Okay, so just to confirm, you're coming on Thursday at four PM, right?
+   [client talking - not recorded, 3s silence]
+Staff: Perfect, that's confirmed then. Thursday at four PM. I'll send you the location on WhatsApp.
+   [client talking - not recorded, 3s silence]
+Staff: Sure, thank you so much. Goodbye.
+   [client talking - not recorded, 2s silence]

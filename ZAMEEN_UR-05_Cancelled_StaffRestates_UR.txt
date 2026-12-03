@@ -1,0 +1,19 @@
+Recording: UR-05
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: Meeting Cancelled
+Length: 37.2s
+
+Staff: السلام علیکم خان صاحب، احمد زمین ڈاٹ کام سے، آپ کی Thursday four PM والی meeting کے حوالے سے۔
+   (Hello Mr. Khan, Ahmed from Zameen.com, about your Thursday four PM meeting.)
+   [client talking - not recorded, 6s silence]
+Staff: سمجھ گیا، یعنی ابھی آپ کو اس project میں دلچسپی نہیں ہے۔
+   (I understand, so you're not interested in the project right now.)
+   [client talking - not recorded, 5s silence]
+Staff: کوئی بات نہیں، تو میں آپ کی Thursday والی meeting cancel کر دیتا ہوں۔
+   (No problem, I'll cancel your Thursday meeting.)
+   [client talking - not recorded, 3s silence]
+Staff: ہو گیا، آپ کی meeting cancel ہو گئی ہے۔ بعد میں کچھ چاہیے ہو تو کال کر لیجیے گا۔ اللہ حافظ۔
+   (Done, your meeting is cancelled. Call me if you need anything later. Goodbye.)
+   [client talking - not recorded, 2s silence]

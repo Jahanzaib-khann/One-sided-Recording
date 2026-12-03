@@ -1,0 +1,19 @@
+Recording: UR-09
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: No meeting outcome (bad line, no real conversation)
+Length: 36.8s
+
+Staff: ہیلو؟ ہیلو؟
+   (Hello? Hello?)
+   [client talking - not recorded, 4s silence]
+Staff: آواز آ رہی ہے؟ ہیلو؟
+   (Can you hear me? Hello?)
+   [client talking - not recorded, 7s silence]
+Staff: آپ کی آواز کٹ رہی ہے... ہیلو؟
+   (Your voice is breaking... hello?)
+   [client talking - not recorded, 9s silence]
+Staff: صحیح آواز نہیں آ رہی، میں آپ کو دوبارہ کال کرتا ہوں۔
+   (I can't hear properly, I'll call you back.)
+   [client talking - not recorded, 5s silence]

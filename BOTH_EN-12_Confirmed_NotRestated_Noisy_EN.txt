@@ -1,0 +1,17 @@
+Recording: EN-12
+Tenant: both
+Language: en
+Noise: office
+Expected: NOT Meeting Confirmed
+Length: 35.7s
+
+Staff: Hello, Mr. Khan? This is Ali from the property team, about the meeting.
+   [client talking - not recorded, 7s silence]
+Staff: Yes.
+   [client talking - not recorded, 4s silence]
+Staff: Yes, yes, okay.
+   [client talking - not recorded, 6s silence]
+Staff: Right, right.
+   [client talking - not recorded, 5s silence]
+Staff: Okay, great. Thank you, bye.
+   [client talking - not recorded, 3s silence]

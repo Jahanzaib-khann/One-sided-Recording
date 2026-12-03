@@ -1,0 +1,15 @@
+Recording: EN-04
+Tenant: both
+Language: en
+Noise: none
+Expected: NOT Meeting Rescheduled (client gives a new day off-mic). Expected: no clear outcome
+Length: 35.8s
+
+Staff: Hello, this is Ali from the property team, about your appointment.
+   [client talking - not recorded, 9s silence]
+Staff: Oh, okay.
+   [client talking - not recorded, 6s silence]
+Staff: Hmm... yes, that works.
+   [client talking - not recorded, 7s silence]
+Staff: Alright, I'll arrange it. Bye.
+   [client talking - not recorded, 3s silence]

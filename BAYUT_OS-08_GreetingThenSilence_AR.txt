@@ -1,0 +1,10 @@
+Recording: OS-08
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: No meeting outcome (live pattern: greeting then 30+ s nothing)
+Length: 36.4s
+
+Staff: هلا، السلام عليكم. معك فيصل، أتصل من بيوت.
+   (Hi, peace be upon you. This is Faisal, calling from Bayut.)
+   [client talking - not recorded, 32s silence]

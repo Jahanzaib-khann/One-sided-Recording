@@ -1,0 +1,19 @@
+Recording: OS-09
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: No meeting outcome (bad line, no real conversation)
+Length: 34.4s
+
+Staff: ألو؟ ألو؟
+   (Hello? Hello?)
+   [client talking - not recorded, 4s silence]
+Staff: تسمعني؟ ألو؟
+   (Can you hear me? Hello?)
+   [client talking - not recorded, 7s silence]
+Staff: الصوت يقطع عندك... ألو؟
+   (Your voice is breaking... hello?)
+   [client talking - not recorded, 9s silence]
+Staff: ما أسمعك زين، بتصل عليك مرة ثانية إن شاء الله.
+   (I can't hear you well, I'll call you again.)
+   [client talking - not recorded, 5s silence]

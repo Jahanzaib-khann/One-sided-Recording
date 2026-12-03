@@ -1,0 +1,22 @@
+Recording: UR-12
+Tenant: zameen
+Language: ur
+Noise: office
+Expected: NOT Meeting Confirmed
+Length: 36.3s
+
+Staff: السلام علیکم، خان صاحب؟ احمد بات کر رہا ہوں زمین سے، meeting کے بارے میں۔
+   (Hello, Mr. Khan? Ahmed from Zameen, about the meeting.)
+   [client talking - not recorded, 7s silence]
+Staff: جی۔
+   (Yes.)
+   [client talking - not recorded, 4s silence]
+Staff: جی جی، اچھا۔
+   (Yes yes, okay.)
+   [client talking - not recorded, 6s silence]
+Staff: ٹھیک ہے، ٹھیک ہے۔
+   (Alright, alright.)
+   [client talking - not recorded, 5s silence]
+Staff: اوکے، شکریہ، اللہ حافظ۔
+   (Okay, thanks, goodbye.)
+   [client talking - not recorded, 3s silence]

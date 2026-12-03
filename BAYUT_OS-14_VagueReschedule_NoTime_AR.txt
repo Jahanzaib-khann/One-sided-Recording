@@ -1,0 +1,19 @@
+Recording: OS-14
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: Edge: client wants to move it but gives no day/time. Check ticket: likely no clear outcome / Follow Up, NOT Rescheduled with a made-up date
+Length: 37.5s
+
+Staff: السلام عليكم، معك فيصل من بيوت بخصوص موعد الخميس الساعة أربع.
+   (Hello, Faisal from Bayut about Thursday's four o'clock appointment.)
+   [client talking - not recorded, 6s silence]
+Staff: آها، الخميس ما يمديك؟ طيب.
+   (Oh, Thursday doesn't work? Okay.)
+   [client talking - not recorded, 6s silence]
+Staff: يعني الأسبوع الجاي إن شاء الله، بس ما تعرف أي يوم؟ ولا يهمك.
+   (So next week, but you don't know which day? No problem.)
+   [client talking - not recorded, 6s silence]
+Staff: تمام، كلمني إذا تحدد عندك وقت. مع السلامة.
+   (Okay, call me when you know a time. Goodbye.)
+   [client talking - not recorded, 2s silence]

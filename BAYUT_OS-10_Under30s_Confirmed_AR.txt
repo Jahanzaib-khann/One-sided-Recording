@@ -1,0 +1,13 @@
+Recording: OS-10
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: No analysis (under 30 s) even though staff restates the confirmation
+Length: 14.7s
+
+Staff: السلام عليكم، معك فيصل من بيوت. نأكد موعدك الخميس الساعة أربع العصر؟
+   (Hello, Faisal from Bayut. Shall we confirm your appointment Thursday at four PM?)
+   [client talking - not recorded, 3s silence]
+Staff: تمام، تم التأكيد. مع السلامة.
+   (Okay, confirmed. Goodbye.)
+   [client talking - not recorded, 2s silence]

@@ -1,0 +1,22 @@
+Recording: UR-03
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: Meeting Rescheduled to Saturday 2 PM
+Length: 42.7s
+
+Staff: السلام علیکم خان صاحب، احمد زمین ڈاٹ کام سے، آپ کی Thursday four PM والی meeting کے بارے میں۔
+   (Hello Mr. Khan, Ahmed from Zameen.com, about your Thursday four PM meeting.)
+   [client talking - not recorded, 6s silence]
+Staff: اچھا، Thursday آپ کے لیے ٹھیک نہیں ہے؟ کوئی مسئلہ نہیں۔
+   (Oh, Thursday doesn't suit you? No problem.)
+   [client talking - not recorded, 5s silence]
+Staff: تو Saturday کیسا رہے گا؟ two PM آپ کے لیے ٹھیک ہے؟
+   (How about Saturday? Is two PM okay?)
+   [client talking - not recorded, 4s silence]
+Staff: ٹھیک ہے، تو میں آپ کی meeting Thursday سے Saturday two PM پر shift کر دیتا ہوں۔
+   (Okay, I'm moving your meeting from Thursday to Saturday two PM.)
+   [client talking - not recorded, 3s silence]
+Staff: ہو گیا، آپ کی meeting اب Saturday کو two PM پر ہے۔ اللہ حافظ۔
+   (Done, your meeting is now Saturday at two PM. Goodbye.)
+   [client talking - not recorded, 2s silence]

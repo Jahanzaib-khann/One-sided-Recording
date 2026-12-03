@@ -1,0 +1,19 @@
+Recording: OS-04
+Tenant: bayut
+Language: ar
+Noise: none
+Expected: NOT Meeting Rescheduled (client gives a new day off-mic, staff never says it). Expected: no clear outcome
+Length: 36.4s
+
+Staff: السلام عليكم، معك فيصل من بيوت بخصوص موعدك.
+   (Hello, Faisal from Bayut about your appointment.)
+   [client talking - not recorded, 9s silence]
+Staff: آها، طيب.
+   (Oh, okay.)
+   [client talking - not recorded, 6s silence]
+Staff: إيه... إيه، يصير.
+   (Yes... yes, that works.)
+   [client talking - not recorded, 7s silence]
+Staff: تمام، أبشر، أرتبها لك. مع السلامة.
+   (Alright, sure, I'll arrange it. Goodbye.)
+   [client talking - not recorded, 2s silence]

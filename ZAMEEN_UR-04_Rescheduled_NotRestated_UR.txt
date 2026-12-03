@@ -1,0 +1,19 @@
+Recording: UR-04
+Tenant: zameen
+Language: ur
+Noise: none
+Expected: NOT Meeting Rescheduled (client gives a new day off-mic). Expected: no clear outcome
+Length: 38.2s
+
+Staff: السلام علیکم، احمد بات کر رہا ہوں زمین سے، آپ کی appointment کے بارے میں۔
+   (Hello, Ahmed from Zameen, about your appointment.)
+   [client talking - not recorded, 9s silence]
+Staff: اچھا، اچھا۔
+   (Oh, okay.)
+   [client talking - not recorded, 6s silence]
+Staff: ہمم... جی، ہو جائے گا۔
+   (Hmm... yes, that works.)
+   [client talking - not recorded, 7s silence]
+Staff: ٹھیک ہے، میں arrange کر دیتا ہوں۔ اللہ حافظ۔
+   (Alright, I'll arrange it. Goodbye.)
+   [client talking - not recorded, 3s silence]
